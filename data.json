@@ -511,14 +511,14 @@
     }
   },
   {
-    "name": "Microsoft PowerToys",
-    "source":"https://github.com/microsoft/PowerToys/releases",
-    "logo": "images/Microsoft PowerToys.jpg",
-    "description": "Microsoft PowerToys 是一套由微软官方开发、开源且完全免费的系统实用工具合集，包含：文件锁止器、窗口分区、快速启动、改键、窗口置顶等功能",
+    "name": "DeadLock",
+    "source":"https://github.com/CodeDead/DeadLock/releases/",
+    "logo": "images/null.png",
+    "description": "DeadLock 是一款 Windows 开源免费的文件解锁工具，用于解决文件或文件夹被其他程序占用而无法删除、移动、重命名等问题。它可以查找锁定文件的进程并解除占用，操作简单，类似经典的 Unlocker。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/microsoft/PowerToys/releases/download/v0.99.1/PowerToysSetup-0.99.1-x64.exe","arm64":"https://github.com/microsoft/PowerToys/releases/download/v0.99.1/PowerToysSetup-0.99.1-arm64.exe"}
+        "links": { "universal":"https://github.com/CodeDead/DeadLock/releases/download/v1.5.1/DeadLock.Setup.exe"}
       }
     }
   },
