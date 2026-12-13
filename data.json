@@ -485,6 +485,24 @@
       }
     }
   },
+   {
+    "name": "MPV",
+    "source": [
+        "https://github.com/mpv-player/mpv/releases",
+        "https://mpv.io/installation/"
+    ],
+    "logo": "images/MPV.png",
+    "description": "MPV 是一款免费、开源、跨平台的轻量级媒体播放器，它基于 MPlayer 和 mplayer2，兼容几乎所有常见音视频格式，支持硬件加速、字幕、自定义脚本及命令行控制，以简洁、高性能和高度可定制著称。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64":"https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-x86_64-w64-mingw32-full.zip","x86":"https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-i686-w64-mingw32.zip","arm64":"https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-aarch64-w64-mingw32-full.zip"}
+      },
+      "macos":{
+        "links":{"intel":"https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-macos-15-intel.zip","apple_silicon":"https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-macos-15-arm.zip"}
+      }
+    }
+  },
   {
     "name": "MSYS2",
     "source": [
