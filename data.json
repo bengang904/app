@@ -765,24 +765,6 @@
     }
   },
   {
-    "name": "Visual Studio Code",
-    "source":"https://code.visualstudio.com/",
-    "logo": "images/Visual Studio Code.png",
-    "description": "Visual Studio Code 是由 Microsoft 开发的一款免费、开源的轻量级源代码编辑器。",
-    "platforms": {
-      "windows": {
-        "supported_versions": ["10", "11"],
-        "links": { "x64":"https://update.code.visualstudio.com/1.87.2/win32-x64-user/stable","arm64":"https://update.code.visualstudio.com/latest/win32-arm64-user/stable"}
-      },
-      "macos":{
-        "links":{"intel":"https://update.code.visualstudio.com/latest/darwin/stable","apple_silicon":"https://update.code.visualstudio.com/latest/darwin-arm64/stable"}
-      },
-      "linux":{
-        "links":{"x64":"https://update.code.visualstudio.com/latest/linux-x64/stable","arm64":"https://update.code.visualstudio.com/latest/linux-arm64/stable"}
-      }
-    }
-  },
-  {
     "name": "VLC media player",
     "source":"https://download.videolan.org/pub/videolan/vlc/last/",
     "logo": "images/VLC media player.png",
@@ -803,6 +785,24 @@
       },
       "ios":{
         "links":{"ios":"https://apps.apple.com/us/app/vlc-media-player/id650377962"}
+      }
+    }
+  },
+     {
+    "name": "VSCodium",
+    "source":"https://github.com/VSCodium/vscodium/releases",
+    "logo": "images/VSCodium.png",
+    "description": "VSCodium 是基于微软 VS Code 开源代码构建的免费、开源代码编辑器，移除了微软品牌、专有遥测及部分专有服务。支持 Python、C++、HTML、JavaScript、插件扩展、Git 和终端，可作为 VS Code 的替代品。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64":"https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe", "arm64":"https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-arm64-1.143.17232.exe"}
+      },
+      "macos":{
+        "links":{"intel":"https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.x64.1.143.17232.dmg","apple_silicon":"https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg"}
+      },
+      "linux":{
+        "links":{"x64":"https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-x64-1.143.17232.tar.gz", "arm64":"https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-arm64-1.143.17232.tar.gz"}
       }
     }
   },
