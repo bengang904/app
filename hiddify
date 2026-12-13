@@ -2,36 +2,21 @@
   {
     "name": "7-Zip",
     "source": [
-    "https://github.com/mcmilk/7-Zip-zstd/releases",
-    "https://www.7-zip.org/"
+    "https://github.com/ip7z/7zip/releases/",
+    "https://www.7-zip.org/download.html"
   ],
     "logo": "images/7-zip.png",
     "description": "7-Zip 是一款免费开源的文件压缩工具，以高压缩率著称，支持 7z, ZIP, RAR 等格式。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64": "https://www.7-zip.org/a/7z2409-x64.exe", "x86": "https://www.7-zip.org/a/7z2600.exe", "arm64": "https://www.7-zip.org/a/7z2600-arm64.exe" }
+        "links": { "x64": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe", "x86":"https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe", "arm64": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe","arm32":"https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe"}
       },
       "macos": {
-        "links": { "universal": "https://www.7-zip.org/a/7z2600-mac.tar.xz"}
+        "links": { "intel":"https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac-x64.tar.xz", "apple_silicon": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz"}
       },
       "linux": {
-        "links": { "x64": "https://www.7-zip.org/a/7z2600-linux-x64.tar.xz", "x86": "https://www.7-zip.org/a/7z2600-linux-x86.tar.xz", "arm64": "https://www.7-zip.org/a/7z2600-linux-arm64.tar.xz", "arm32": "https://www.7-zip.org/a/7z2600-linux-arm.tar.xz"}
-      }
-    }
-  },
-  {
-    "name": "APNG Assembler",
-    "source": "https://github.com/apngasm/apngasm/releases",
-    "logo": "images/APNG Assembler.png",
-    "description": "将多张PNG合成为APNG动图的工具，支持高质量透明动画，完全开源免费。",
-    "platforms": {
-      "windows": {
-        "supported_versions": ["10", "11"],
-        "links": { "x64": "https://github.com/apngasm/apngasm/releases/download/3.1.1/apngasm_3.1-0_AMD64.exe" }
-      },
-      "macos": {
-        "links": { "universal": "https://github.com/apngasm/apngasm/releases/download/3.1.1/apngasm_3.1-0_i386.dmg" }
+        "links": { "x64": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz", "x86":"https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x86.tar.xz", "arm64": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz", "arm32":"https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm.tar.xz"}
       }
     }
   },
@@ -42,38 +27,21 @@
         "https://www.arduino.cc/en/software"
     ],
     "logo": "images/Arduino IDE.png",
-    "description": "开源微控制器编程环境，支持代码编写、调试及上传至开发板，适合初学者。",
+    "description": "Arduino IDE 是一个开源微控制器编程环境，支持代码编写、调试及上传至开发板，适合初学者。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal": "https://github.com/arduino/arduino-ide/releases/download/2.3.8/arduino-ide_2.3.8_Windows_64bit.exe"}
+        "links": { "universal": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Windows_64bit.exe"}
       },
       "macos": {
-        "links": { "intel": "https://github.com/arduino/arduino-ide/releases/download/2.3.8/arduino-ide_2.3.8_macOS_64bit.dmg", "apple_silicon": "https://github.com/arduino/arduino-ide/releases/download/2.3.8/arduino-ide_2.3.8_macOS_arm64.dmg" }
+        "links": { "intel": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_macOS_64bit.dmg", "apple_silicon": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_macOS_arm64.dmg" }
       },
       "linux": {
-        "links": { "x64": "https://github.com/arduino/arduino-ide/releases/download/2.3.8/arduino-ide_2.3.8_Linux_64bit.AppImage"}
+        "links": { "x64": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Linux_64bit.AppImage"}
       }
     }
   },
-  {
-    "name": "Audacity",
-    "source": "https://github.com/audacity/audacity/releases",
-    "logo": "images/Audacity.png",
-    "description": "免费、开源的多轨音频编辑和录制软件，支持多种插件和音频处理效果。",
-    "platforms": {
-      "windows": {
-        "supported_versions": ["10", "11"],
-        "links": { "x64": "https://github.com/audacity/audacity/releases/download/Audacity-3.4.2/audacity-win-3.4.2-64bit.exe", "x86": "https://github.com/audacity/audacity/releases/download/Audacity-3.4.2/audacity-win-3.4.2-32bit.exe" }
-      },
-      "macos": {
-        "links": { "universal": "https://github.com/audacity/audacity/releases/download/Audacity-3.4.2/audacity-macOS-3.4.2-universal.dmg","intel":"https://github.com/audacity/audacity/releases/download/Audacity-3.4.2/audacity-macOS-3.4.2-x86_64.dmg", "apple_silicon":"https://github.com/audacity/audacity/releases/download/Audacity-3.4.2/audacity-macOS-3.4.2-arm64.dmg" }
-      },
-      "linux": {
-        "links": { "x64": "https://github.com/audacity/audacity/releases/download/Audacity-3.4.2/audacity-linux-3.4.2-x64.AppImage" }
-      }
-    }
-  },
+  
   {
     "name": "BalenaEtcher",
     "source": "https://github.com/balena-io/etcher/releases/",
@@ -82,13 +50,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64": "https://github.com/balena-io/etcher/releases/download/v2.1.4/balenaEtcher-win32-x64-2.1.4.zip"}
+        "links": { "x64": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-win32-x64-2.1.12.zip"}
       },
       "macos":{
-        "links":{"intel":"https://github.com/balena-io/etcher/releases/download/v2.1.4/balenaEtcher-2.1.4-x64.dmg","apple_silicon":"https://github.com/balena-io/etcher/releases/download/v2.1.4/balenaEtcher-2.1.4-arm64.dmg"}
+        "links":{"intel":"https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-x64.dmg","apple_silicon":"https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg"}
       },
       "linux":{
-        "links":{"arm64":"https://github.com/balena-io/etcher/releases/download/v2.1.4/balena-etcher_2.1.4_amd64.deb","x64":"https://github.com/balena-io/etcher/releases/download/v2.1.4/balenaEtcher-linux-x64-2.1.4.zip"}
+        "links":{"arm64":"https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher_2.1.12_amd64.deb","x64":"https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher-2.1.12-1.x86_64.rpm"}
       }
     }
   },
@@ -96,38 +64,11 @@
     "name": "Bulk Crap Uninstaller",
     "source": "https://github.com/Klocman/Bulk-Crap-Uninstaller/releases",
     "logo": "images/Bulk Crap Uninstaller.png",
-    "description": "Bulk Crap Uninstaller 是一款 开源、免费的 Windows 卸载管理工具，用于批量卸载软件、清理残留文件和注册表，比系统自带卸载器更彻底，支持静默卸载和强制删除。",
+    "description": "Bulk Crap Uninstaller 是一款开源、免费的 Windows 卸载管理工具，用于批量卸载软件、清理残留文件和注册表，比系统自带卸载器更彻底，支持静默卸载和强制删除。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64": "https://github.com/Klocman/Bulk-Crap-Uninstaller/releases/download/v6.0/BCUninstaller_6.0.0_portable-x64.zip"}
-      }
-    }
-  },
-  {
-    "name": "Bitwarden",
-    "source": [
-        "https://github.com/bitwarden/clients/releases",
-        "https://github.com/bitwarden/android/releases"
-    ],
-    "logo": "images/Bitwarden.png",
-    "description": "Bitwarden 是一款开源的密码管理器，可以帮助你安全地存储、生成和管理密码、密钥及其他敏感信息。",
-    "platforms": {
-      "windows": {
-        "supported_versions": ["10", "11"],
-        "links": { "universal": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.1.1/Bitwarden-Portable-2026.1.1.exe"}
-      },
-      "macos": {
-        "links": {"universal": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.1.1/Bitwarden-2026.1.1-universal.dmg" }
-      },
-      "ios": {
-        "links": {"ios":"https://apps.apple.com/us/app/bitwarden-password-manager/id1137397744"}
-      },
-      "android": {
-        "links":{"universal":"https://github.com/bitwarden/android/releases/download/v2026.2.0-bwpm/com.x8bit.bitwarden-fdroid.apk"}
-      },
-      "linux": {
-        "links": { "x64": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.1.1/Bitwarden-2026.1.1-amd64.deb"}
+        "links": { "universal": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe"}
       }
     }
   },
@@ -198,7 +139,7 @@
     "description": "Clipy是一个免费的开源剪贴板管理工具，允许你管理历史剪贴板内容。",
     "platforms": {
       "macos": {
-        "links": { "universal": "https://github.com/Clipy/Clipy/releases/download/1.2.1/Clipy_1.2.1.dmg"}
+        "links": { "universal": "https://github.com/Clipy/Clipy/releases/download/1.4.2/Clipy_1.4.2.dmg"}
       }
     }
   },
@@ -210,7 +151,7 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://ftp.osuosl.org/pub/deluge/windows/deluge-2.1.1-win64-setup.exe", "x86": "https://ftp.osuosl.org/pub/deluge/windows/deluge-2.1.1-win32-setup.exe"}
+        "links": { "x64":"https://ftp.osuosl.org/pub/deluge/windows/deluge-2.2.0-win64-setup.exe", "x86": "https://ftp.osuosl.org/pub/deluge/windows/deluge-2.2.0-win32-setup.exe"}
       },
       "macos": {
         "links": { "intel x64": "https://ftp.osuosl.org/pub/deluge/mac_osx/deluge-1.3.12-osx-x64-inst.dmg","intel x86":"https://ftp.osuosl.org/pub/deluge/mac_osx/deluge-1.3.11-osx-x86.tbz2"}
@@ -228,7 +169,7 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal":"https://github.com/lostindark/DriverStoreExplorer/releases/download/v0.12.64/DriverStoreExplorer.v0.12.64.zip"}
+        "links": { "universal":"https://github.com/lostindark/DriverStoreExplorer/releases/download/v1.0.75/DriverStoreExplorer-v1.0.75.zip"}
       }
     }
   },
@@ -240,7 +181,7 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://www.voidtools.com/Everything-1.4.1.1032.x64-Setup.exe","x86":"https://www.voidtools.com/Everything-1.4.1.1026.x86-Setup.exe","arm32":"https://www.voidtools.com/Everything-1.4.1.1032.ARM.zip","arm64":"https://www.voidtools.com/Everything-1.4.1.1032.ARM64.zip"}
+        "links": { "x64":"https://www.voidtools.com/Everything-1.4.1.1032.x64-Setup.exe","x86":"https://www.voidtools.com/Everything-1.4.1.1032.x86-Setup.exe","arm32":"https://www.voidtools.com/Everything-1.4.1.1032.ARM.zip","arm64":"https://www.voidtools.com/Everything-1.4.1.1032.ARM64.zip"}
       }
     }
   },
@@ -252,16 +193,16 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://archive.mozilla.org/pub/firefox/releases/99.0b8/win64/en-US/Firefox%20Setup%2099.0b8.exe","x86":"https://archive.mozilla.org/pub/firefox/releases/99.0b8/win32/en-US/Firefox%20Installer.exe","arm64":"https://archive.mozilla.org/pub/firefox/releases/99.0b8/win64-aarch64/en-US/Firefox%20Setup%2099.0b8.exe"}
+        "links": { "x64":"https://archive.mozilla.org/pub/firefox/releases/162.0/win64/en-US/Firefox%20Setup%20162.0.exe","x86":"https://archive.mozilla.org/pub/firefox/releases/162.0/win32/en-US/Firefox%20Setup%20162.0.exe","arm64":"https://archive.mozilla.org/pub/firefox/releases/162.0/win64-aarch64/en-US/Firefox%20Setup%20162.0.exe"}
       },
       "macos":{
-        "links":{"universal":"https://archive.mozilla.org/pub/firefox/releases/99.0b8/mac/en-US/Firefox%2099.0b8.dmg"}
+        "links":{"universal":"https://archive.mozilla.org/pub/firefox/releases/162.0/mac/en-US/Firefox%20162.0.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://archive.mozilla.org/pub/firefox/releases/99.0b8/linux-x86_64/en-US/firefox-99.0b8.tar.bz2","x86":"https://archive.mozilla.org/pub/firefox/releases/99.0b8/linux-i686/en-US/firefox-99.0b8.tar.bz2"}
+        "links":{"x64":"https://archive.mozilla.org/pub/firefox/releases/162.0/linux-x86_64/en-US/firefox-162.0.deb"}
       },
       "android":{
-        "links":{"universal":"https://archive.mozilla.org/pub/fenix/releases/149.0b4/android/fenix-149.0b4-android/fenix-149.0b4.multi.android-universal.apk","x64":"https://archive.mozilla.org/pub/fenix/releases/149.0b4/android/fenix-149.0b4-android-x86_64/fenix-149.0b4.multi.android-x86_64.apk","arm64":"https://archive.mozilla.org/pub/fenix/releases/149.0b4/android/fenix-149.0b4-android-arm64-v8a/fenix-149.0b4.multi.android-arm64-v8a.apk","arm32":"https://archive.mozilla.org/pub/fenix/releases/149.0b4/android/fenix-149.0b4-android-armeabi-v7a/fenix-149.0b4.multi.android-armeabi-v7a.apk"}
+        "links":{"universal":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android/fenix-162.0.multi.android-universal.apk","x64":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android-x86_64/fenix-162.0.multi.android-x86_64.apk","arm64":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android-arm64-v8a/fenix-162.0.multi.android-arm64-v8a.apk","arm32":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android-armeabi-v7a/fenix-162.0.multi.android-armeabi-v7a.apk"}
       },
       "ios":{
         "links":{"ios":"https://apps.apple.com/us/app/firefox-private-web-browser/id989804926"}
@@ -279,10 +220,10 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/FreeCAD/FreeCAD/releases/download/1.1rc3/FreeCAD_1.1rc3-Windows-x86_64-py311-installer.exe"}
+        "links": { "x64":"https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.09/FreeCAD_weekly-2026.12.09-Windows-x86_64-installer.exe","arm64":"https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.09/FreeCAD_weekly-2026.12.09-Windows-arm64-experimental.7z"}
       },
       "macos":{
-        "links":{"intel":"https://github.com/FreeCAD/FreeCAD/releases/download/1.1rc3/FreeCAD_1.1rc3-macOS-x86_64-py311.dmg","apple_silicon":"https://github.com/FreeCAD/FreeCAD/releases/download/1.1rc3/FreeCAD_1.1rc3-macOS-arm64-py311.dmg"}
+        "links":{"intel":"https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.09/FreeCAD_weekly-2026.12.09-macOS10-x86_64.dmg","apple_silicon":"https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.09/FreeCAD_weekly-2026.12.09-macOS11-arm64.dmg"}
       },
       "linux":{
         "links":{"x64":"https://github.com/FreeCAD/FreeCAD/releases/download/1.1rc3/FreeCAD_1.1rc3-Linux-x86_64-py311.AppImage","arm64":"https://github.com/FreeCAD/FreeCAD/releases/download/1.1rc3/FreeCAD_1.1rc3-Linux-aarch64-py311.AppImage"}
@@ -297,13 +238,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal":"https://download.gimp.org/gimp/v3.0/windows/gimp-3.0.2-setup-1.exe"}
+        "links": { "universal":"https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe"}
       },
       "macos":{
-        "links":{"intel":"https://download.gimp.org/gimp/v3.0/macos/gimp-3.0.2-x86_64.dmg","apple_silicon":"https://download.gimp.org/gimp/v3.0/macos/gimp-3.0.2-arm64.dmg"}
+        "links":{"intel":"https://download.gimp.org/pub/gimp/v3.2/macos/gimp-3.2.8-x86_64.dmg","apple_silicon":"https://download.gimp.org/pub/gimp/v3.2/macos/gimp-3.2.8-arm64.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://download.gimp.org/gimp/v3.0/linux/GIMP-3.0.2-x86_64.AppImage","arm64":"https://download.gimp.org/gimp/v3.0/linux/GIMP-3.0.2-aarch64.AppImage"}
+        "links":{"x64":"https://download.gimp.org/gimp/v3.2/linux/GIMP-3.2.8-x86_64.AppImage","arm64":"https://download.gimp.org/gimp/v3.2/linux/GIMP-3.2.8-aarch64.AppImage"}
       }
     }
   },
@@ -318,16 +259,16 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_win64.exe.zip","x86":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_win32.exe.zip","arm64":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_windows_arm64.exe.zip"}
+        "links": { "x64":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip","x86":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win32.exe.zip","arm64":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip"}
       },
       "macos":{
-        "links":{"universal":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_macos.universal.zip"}
+        "links":{"intel":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip","apple_silicon":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip"}
       },
       "linux":{
-        "links":{"x64":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_linux.x86_64.zip","x86":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_linux.x86_32.zip","arm64":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_linux.arm64.zip","arm32":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_linux.arm32.zip"}
+        "links":{"x64":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip","x86":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_32.zip","arm64":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip","arm32":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm32.zip"}
       },
       "android":{
-        "links":{"universal":"https://github.com/godotengine/godot/releases/download/4.6.1-stable/Godot_v4.6.1-stable_android_editor.apk"}
+        "links":{"universal":"https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk"}
       }
     }
   },
@@ -356,25 +297,17 @@
         "https://handbrake.fr/downloads.php"
     ],
     "logo": "images/HandBrake.png",
-    "description": "HandBrake 是一款开源的视频转码软件，用于将视频文件从一种格式转换为另一种格式。",
+    "description": "HandBrake 是一款开源的视频转码软件，用于视频压缩和转换格式。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/HandBrake/HandBrake/releases/download/1.10.2/HandBrake-1.10.2-x86_64-Win_GUI.exe","arm64":"https://github.com/HandBrake/HandBrake/releases/download/1.10.2/HandBrake-1.10.2-arm64-Win_GUI.exe"}
+        "links": { "x64":"https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe","arm64":"https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe"}
       },
       "macos":{
-        "links":{"universal":"https://github.com/HandBrake/HandBrake/releases/download/1.10.2/HandBrake-1.10.2.dmg"}
-      }
-    }
-  },
-  {
-    "name": "Hex Fiend",
-    "source": "https://github.com/HexFiend/HexFiend/releases",
-    "logo": "images/Hex Fiend.png",
-    "description": "Hex Fiend 是一款开源免费的 macOS 十六进制编辑器，专注于快速处理大文件，常用于系统镜像修改、固件调试、逆向分析等底层数据编辑场景。",
-    "platforms": {
-      "macos":{
-        "links":{"universal":"https://github.com/HexFiend/HexFiend/releases/download/v2.18.1/Hex_Fiend_2.18.1.dmg"}
+        "links":{"universal":"https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg"}
+      },
+      "linux":{
+        "links":{"x64":"https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64.flatpak"}
       }
     }
   },
@@ -389,34 +322,55 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Windows-Portable-x64.zip"}
+        "links": { "x64":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Windows-Setup-x64.exe"}
       },
       "macos":{
-        "links":{"universal":"https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-MacOS.dmg"}
+        "links":{"universal":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-MacOS.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Linux-x64-AppImage.AppImage"}
+        "links":{"x64":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Linux-x64.AppImage","arm64":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Linux-arm64.AppImage"}
       },
       "android":{
-        "links":{"universal":"https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Android-universal.apk","arm64":"https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Android-arm64.apk","arm32":"https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Android-arm7.apk","x64":"https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Android-x86_64.apk"}
+        "links":{"universal":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Android-universal.apk","arm64":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Android-arm64.apk","arm32":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Android-arm7.apk","x64":"https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-Android-x86_64.apk"}
+      }
+    }
+  },
+  {
+    "name": "ImHex",
+    "source": [
+      "https://imhex.werwolv.net",
+      "https://github.com/WerWolv/ImHex/releases/"
+    ]
+    "logo": "images/ImHex.png",
+    "description": "ImHex 是一款免费开源的跨平台十六进制编辑器，可用于查看、编辑和分析二进制文件，具备数据解析、模式匹配、文件结构识别等功能，适合逆向工程和数据分析。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64":"https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi","arm64":"https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-arm64.msi"}
+      },
+      "macos":{
+        "links":{"intel":"https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-NoGPU-x86_64.dmg","apple_silicon":"https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg"}
+      },
+      "linux":{
+        "links":{"x64":"https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.AppImage","arm64":"https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.AppImage"}
       }
     }
   },
    {
     "name": "Inkscape",
-    "source": "https://inkscape.org/release/dev/platforms",
+    "source": "https://inkscape.org/release/",
     "logo": "images/Inkscape.png",
     "description": "Inkscape 是一款免费的开源矢量图形编辑软件，用于创建和编辑矢量图像。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://inkscape.org/gallery/item/55865/inkscape-1.4.1_2025-03-31_cac3661-x64.exe"}
+        "links": { "x64":"https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.exe"}
       },
       "macos":{
-        "links":{"intel":"https://inkscape.org/gallery/item/56347/Inkscape-1.4.230579_x86_64.dmg","apple_silicon":"https://inkscape.org/gallery/item/53562/Inkscape-1.4.0-rc128712_arm64.dmg"}
+        "links":{"intel":"https://media.inkscape.org/dl/resources/file/Inkscape-1.4.4_x86_64.dmg","apple_silicon":"https://media.inkscape.org/dl/resources/file/Inkscape-1.4.4_arm64.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://inkscape.org/gallery/item/58919/Inkscape-0d15f75-x86_64.AppImage"}
+        "links":{"universal":"https://media.inkscape.org/dl/resources/file/Inkscape-1.4.4.AppImage"}
       }
     }
   },
@@ -428,13 +382,34 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal":"https://download.kde.org/stable/kdenlive/25.12/windows/kdenlive-25.12.2.exe"}
+        "links": { "universal":"https://download.kde.org/stable/kdenlive/26.08/windows/kdenlive-26.08.3.exe"}
       },
       "macos":{
-        "links":{"intel":"https://download.kde.org/stable/kdenlive/25.12/macOS/kdenlive-25.12.2-x86_64.dmg","apple_silicon":"https://download.kde.org/stable/kdenlive/25.12/macOS/kdenlive-25.12.2-arm64.dmg"}
+        "links":{"intel":"https://download.kde.org/stable/kdenlive/26.08/macOS/kdenlive-26.08.3-x86_64.dmg","apple_silicon":"https://download.kde.org/stable/kdenlive/26.08/macOS/kdenlive-26.08.3-arm64.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://download.kde.org/stable/kdenlive/25.12/linux/kdenlive-25.12.2-x86_64.AppImage"}
+        "links":{"x64":"https://download.kde.org/stable/kdenlive/26.08/linux/kdenlive-26.08.3-x86_64.AppImage"}
+      }
+    }
+  },
+   {
+    "name": "KeePassXC",
+    "source": [
+      "https://keepassxc.org/download/",
+      "https://github.com/keepassxreboot/keepassxc/releases"
+    ],
+    "logo": "images/KeePassXC.png",
+    "description": "KeePassXC 是一款免费、开源的本地密码管理软件，它使用加密数据库保存账号、密码和验证码，无需注册账户或联网登录，支持密码生成、浏览器自动填充及离线管理。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64":"https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi", "arm64":"https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi"}
+      },
+      "macos":{
+        "links":{"intel":"https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg","apple_silicon":"https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg"}
+      },
+      "linux":{
+        "links":{"x64":"https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage","arm64":"https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage"}
       }
     }
   },
@@ -449,13 +424,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://download.kde.org/stable/krita/5.3.3/krita-x64-5.3.3-setup.exe","x64-Portable":"https://download.kde.org/stable/krita/5.3.3/krita-x64-5.3.3.zip"}
+        "links": { "x64":"https://download.kde.org/stable/krita/6.0.5/krita-x64-6.0.5-setup.exe"}
       },
       "macos":{
-        "links":{"universal":"https://download.kde.org/stable/krita/5.3.3/krita-5.3.3-signed.dmg"}
+        "links":{"universal":"https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-signed.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://download.kde.org/stable/krita/5.3.3/krita-5.3.3-x86_64.AppImage"}
+        "links":{"x64":"https://download.kde.org/stable/krita/6.0.5/krita-6.0.5-x86_64.AppImage"}
       },
       "android":{
         "links":{"arm32":"https://cdn.kde.org/ci-builds/graphics/krita/master/android-armeabi-v7a/krita-armeabi-v7a-5.4.0-prealpha-32bfa3f8-nightly.apk","arm64":"https://cdn.kde.org/ci-builds/graphics/krita/master/android-arm64-v8a/krita-arm64-v8a-5.4.0-prealpha-32bfa3f8-nightly.apk","x64":"https://cdn.kde.org/ci-builds/graphics/krita/master/android-x86_64/krita-x86_64-5.4.0-prealpha-32bfa3f8-nightly.apk"}
@@ -473,13 +448,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://download.documentfoundation.org/libreoffice/stable/26.2.3/win/x86_64/LibreOffice_26.2.3_Win_x86-64.msi","arm64":"https://download.documentfoundation.org/libreoffice/stable/26.2.3/win/aarch64/LibreOffice_26.2.3_Win_aarch64.msi"}
+        "links": { "x64":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi","arm64":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/aarch64/LibreOffice_26.8.3_Win_aarch64.msi"}
       },
       "macos":{
-        "links":{"intel":"https://download.documentfoundation.org/libreoffice/stable/26.2.3/mac/x86_64/LibreOffice_26.2.3_MacOS_x86-64.dmg","apple_silicon":"https://download.documentfoundation.org/libreoffice/stable/26.2.3/mac/aarch64/LibreOffice_26.2.3_MacOS_aarch64.dmg"}
+        "links":{"intel":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/mac/x86_64/LibreOffice_26.8.3_MacOS_x86-64.dmg","apple_silicon":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/mac/aarch64/LibreOffice_26.8.3_MacOS_aarch64.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://download.documentfoundation.org/libreoffice/stable/26.2.3/rpm/x86_64/LibreOffice_26.2.3_Linux_x86-64_rpm.tar.gz","arm64":"https://download.documentfoundation.org/libreoffice/stable/26.2.3/rpm/aarch64/LibreOffice_26.2.3_Linux_aarch64_rpm.tar.gz"}
+        "links":{"x64":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/rpm/x86_64/LibreOffice_26.8.3_Linux_x86-64_rpm.tar.gz","arm64":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/rpm/aarch64/LibreOffice_26.8.3_Linux_aarch64_rpm.tar.gz"}
       }
     }
   },
@@ -494,31 +469,19 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0-windows-x86-64.exe"}
+        "links": { "x64":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe","arm64":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-arm-64.zip"}
       },
       "macos":{
-        "links":{"universal":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0.dmg"}
+        "links":{"universal":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0-linux-x86-64.AppImage","arm64":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0-linux-arm-64.tar.gz"}
+        "links":{"x64":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.AppImage","arm64":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.deb"}
       },
       "android":{
-        "links":{"universal":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0-android-google-play.apk","arm64":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0-android-arm64v8.apk","arm32":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0-android-arm32v7.apk","x64":"https://github.com/localsend/localsend/releases/download/v1.17.0/LocalSend-1.17.0-android-x64.apk"}
+        "links":{"universal":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk","arm64":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk","arm32":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk","x64":"https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk"}
       },
       "ios":{
         "links":{"ios":"https://apps.apple.com/us/app/localsend/id1661733229"}
-      }
-    }
-  },
-  {
-    "name": "DeadLock",
-    "source":"https://github.com/CodeDead/DeadLock/releases/",
-    "logo": "images/null.png",
-    "description": "DeadLock 是一款 Windows 开源免费的文件解锁工具，用于解决文件或文件夹被其他程序占用而无法删除、移动、重命名等问题。它可以查找锁定文件的进程并解除占用，操作简单，类似经典的 Unlocker。",
-    "platforms": {
-      "windows": {
-        "supported_versions": ["10", "11"],
-        "links": { "universal":"https://github.com/CodeDead/DeadLock/releases/download/v1.5.1/DeadLock.Setup.exe"}
       }
     }
   },
@@ -533,7 +496,7 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/msys2/msys2-installer/releases/download/2025-12-13/msys2-x86_64-20251213.exe","arm64":"https://github.com/msys2/msys2-installer/releases/download/2025-12-13/msys2-arm64-20251213.exe"}
+        "links": { "x64":"https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-x86_64-20261120.exe","arm64":"https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-arm64-20261120.exe"}
       }
     }
   },
@@ -548,13 +511,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/nomacs/nomacs/releases/download/3.22.0/nomacs-setup-x64.msi"}
+        "links": { "x64":"https://github.com/nomacs/nomacs/releases/download/3.23.5/nomacs-setup-x64.msi"}
       },
       "macos":{
-        "links":{"intel":"https://github.com/nomacs/nomacs/releases/download/3.22.0/nomacs-3.22.0-macOS-x86_64.zip","apple_silicon":"https://github.com/nomacs/nomacs/releases/download/3.22.0/nomacs-3.22.0-macOS-arm64.zip"}
+        "links":{"intel":"https://github.com/nomacs/nomacs/releases/download/3.23.5/nomacs-macOS-x86_64.dmg","apple_silicon":"https://github.com/nomacs/nomacs/releases/download/3.23.5/nomacs-macOS-arm64.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://github.com/nomacs/nomacs/releases/download/3.22.0/nomacs-3.22.0-linux-22.04-x86_64-AppImage.zip"}
+        "links":{"x64":"https://github.com/nomacs/nomacs/releases/download/3.23.5/nomacs-linux-x86_64.AppImage","arm64":"https://github.com/nomacs/nomacs/releases/download/3.23.5/nomacs-linux-aarch64.AppImage"}
       }
     }
   },
@@ -569,14 +532,14 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/obsproject/obs-studio/releases/download/32.1.0-rc3/OBS-Studio-32.1.0-rc3-Windows-x64-Installer.exe","arm64":"https://github.com/obsproject/obs-studio/releases/download/32.1.0-rc3/OBS-Studio-32.1.0-rc3-Windows-arm64.zip"}
+        "links": { "x64":"https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe","arm64":"https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip"}
       },
       "macos":{
-        "links":{"intel":"https://github.com/obsproject/obs-studio/releases/download/32.1.0-rc3/OBS-Studio-32.1.0-rc3-macOS-Intel.dmg","apple_silicon":"https://github.com/obsproject/obs-studio/releases/download/32.1.0-rc3/OBS-Studio-32.1.0-rc3-macOS-Apple.dmg"}
+        "links":{"intel":"https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel.dmg","apple_silicon":"https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg"}
       },
       "linux":{
         "supported_versions": ["Ubuntu"],
-        "links":{"x64":"https://github.com/obsproject/obs-studio/releases/download/32.1.0-rc3/OBS-Studio-32.1.0-rc3-Ubuntu-24.04-x86_64.deb"}
+        "links":{"x64":"https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb"}
       }
     }
   },
@@ -588,10 +551,10 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://cdn.kde.org/ci-builds/graphics/okular/master/windows/okular-master-7087-windows-cl-msvc2022-x86_64.exe"}
+        "links": { "x64":"https://cdn.kde.org/ci-builds/graphics/okular/master/windows/okular-master-8371-windows-cl-msvc2022-x86_64.exe"}
       },
       "macos":{
-        "links":{"intel":"https://cdn.kde.org/ci-builds/graphics/okular/master/macos-x86_64/okular-master-7217-macos-clang-x86_64.dmg","apple_silicon":"https://cdn.kde.org/ci-builds/graphics/okular/master/macos-arm64/okular-master-7217-macos-clang-arm64.dmg"}
+        "links":{"intel":"https://cdn.kde.org/ci-builds/graphics/okular/master/macos-x86_64/okular-master-8371-macos-clang-x86_64.dmg","apple_silicon":"https://cdn.kde.org/ci-builds/graphics/okular/master/macos-arm64/okular-master-8371-macos-clang-arm64.dmg"}
       }
     }
   },
@@ -606,13 +569,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal":"https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.6/OpenBoard_Installer_1.7.6.exe"}
+        "links": { "universal":"https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.8rc-261127/OpenBoard_Installer_1.7.8-rc.261127.exe"}
       },
       "macos":{
-        "links":{"universal":"https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.6/openboard_debian_12_1.7.6_amd64.deb"}
+        "links":{"universal":"https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.8rc-261127/OpenBoard-1.7.8rc-261127.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.6/openboard_debian_12_1.7.6_amd64.deb"}
+        "links":{"x64":"https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.8rc-261127/openboard_debian_12_1.7.8.rc.261127_amd64.deb"}
       }
     }
   },
@@ -642,13 +605,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal":"https://www.renpy.org/dl/8.5.0/renpy-8.5.0-sdk.7z.exe"}
+        "links": { "universal":"https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdk.7z.exe"}
       },
       "macos":{
-        "links":{"universal":"https://www.renpy.org/dl/8.5.2/renpy-8.5.2-sdk.dmg"}
+        "links":{"universal":"https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdk.dmg"}
       },
       "linux":{
-        "links":{"universal":"https://www.renpy.org/dl/8.5.2/renpy-8.5.2-sdk.tar.bz2", "arm64":"https://www.renpy.org/dl/8.5.2/renpy-8.5.2-sdkarm.tar.bz2"}
+        "links":{"universal":"https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdk.tar.bz2", "arm64":"https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdkarm.tar.bz2"}
       }
     }
   },
@@ -660,7 +623,7 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal":"https://github.com/pbatard/rufus/releases/download/v4.13/rufus-4.13.exe","x86":"https://github.com/pbatard/rufus/releases/download/v4.13/rufus-4.13_x86.exe","arm64":"https://github.com/pbatard/rufus/releases/download/v4.13/rufus-4.13_arm64.exe"}
+        "links": { "universal":"https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe","x86":"https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe","arm64":"https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe"}
       }
     }
   },
@@ -672,13 +635,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://github.com/Genymobile/scrcpy/releases/download/v3.3.4/scrcpy-win64-v3.3.4.zip","x86":"https://github.com/Genymobile/scrcpy/releases/download/v3.3.4/scrcpy-win32-v3.3.4.zip"}
+        "links": { "x64":"https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win64-v5.1.zip","x86":"https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win32-v5.1.zip"}
       },
       "macos":{
-        "links":{"intel":"https://github.com/Genymobile/scrcpy/releases/download/v3.3.4/scrcpy-macos-x86_64-v3.3.4.tar.gz","apple_silicon":"https://github.com/Genymobile/scrcpy/releases/download/v3.3.4/scrcpy-macos-aarch64-v3.3.4.tar.gz"}
+        "links":{"intel":"https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-macos-x86_64-v5.1.tar.gz","apple_silicon":"https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-macos-aarch64-v5.1.tar.gz"}
       },
       "linux":{
-        "links":{"x64":"https://github.com/Genymobile/scrcpy/releases/download/v3.3.4/scrcpy-linux-x86_64-v3.3.4.tar.gz"}
+        "links":{"x64":"https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-linux-x86_64-v5.1.tar.gz"}
       }
     }
   },
@@ -690,14 +653,32 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x64":"https://sonic-pi.net/files/releases/v4.6.0/Sonic-Pi-for-Win-x64-v4-6-0.msi"}
+        "links": { "x64":"https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Win-x64-v5.0.0.msi","arm64":"https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Win-arm64-v5.0.0.msi"}
       },
       "macos":{
-        "links":{"intel":"https://sonic-pi.net/files/releases/v4.6.0/Sonic-Pi-for-Mac-x64-v4-6-0.dmg","apple_silicon":"https://sonic-pi.net/files/releases/v4.6.0/Sonic-Pi-for-Mac-arm64-v4-6-0.dmg"}
+        "links":{"intel":"https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Mac-x64-v5.0.0.dmg","apple_silicon":"https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Mac-arm64-v5.0.0.dmg"}
       },
       "linux":{
         "supported_versions": ["Raspberry Pi OS"],
-        "links":{"arm64":"https://sonic-pi.net/files/releases/v4.5.1/sonic-pi_4.5.1_1_bookworm.arm64.deb"}
+        "links":{"x64":"https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Linux-x64-v5.0.0.AppImage","x86":"https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Linux-x86-v5.0.0.AppImage","arm64":"https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Linux-arm64-v5.0.0.AppImage"}
+      }
+    }
+  },
+  {
+    "name": "Tenacity",
+    "source": "https://codeberg.org/tenacityteam/tenacity/releases",
+    "logo": "images/Tenacity.png",
+    "description": "Tenacity 是一个免费、开源的多轨音频编辑和录制软件，支持多种插件和音频处理效果。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64": "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86_64.exe", "x86": "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86.exe" }
+      },
+      "macos": {
+        "links": {"intel":"https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-macos-1.3.5-Intel.dmg", "apple_silicon":"https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-macos-1.3.5-Apple%20Silicon.dmg" }
+      },
+      "linux": {
+        "links": { "x64": "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-linux-1.3.5-x86_64.AppImage" }
       }
     }
   },
@@ -709,40 +690,40 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x86":"https://releases.mozilla.org/pub/thunderbird/releases/99.0b2/win32/en-US/Thunderbird%20Setup%2099.0b2.exe","x64":"https://releases.mozilla.org/pub/thunderbird/releases/99.0b2/win64/en-US/Thunderbird%20Setup%2099.0b2.exe"}
+        "links": { "x86":"https://releases.mozilla.org/pub/thunderbird/releases/162.0/win32/zh-CN/Thunderbird%20Setup%20162.0.exe","x64":"https://releases.mozilla.org/pub/thunderbird/releases/162.0/win64/zh-CN/Thunderbird%20Setup%20162.0.exe"}
       },
       "macos":{
-        "links":{"universal":"https://releases.mozilla.org/pub/thunderbird/releases/99.0b2/mac/en-US/Thunderbird%2099.0b2.dmg"}
+        "links":{"universal":"https://releases.mozilla.org/pub/thunderbird/releases/162.0/mac/zh-CN/Thunderbird%20162.0.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://releases.mozilla.org/pub/thunderbird/releases/99.0b2/linux-x86_64/en-US/thunderbird-99.0b2.tar.bz2","x86":"https://releases.mozilla.org/pub/thunderbird/releases/99.0b2/linux-i686/en-US/thunderbird-99.0b2.tar.bz2"}
+        "links":{"x64":"https://releases.mozilla.org/pub/thunderbird/releases/162.0/linux-x86_64/zh-CN/thunderbird-162.0.tar.xz"}
       },
       "android":{
-        "links":{"universal":"https://releases.mozilla.org/pub/thunderbird-mobile/android/releases/17.0b4/thunderbird-17.0b4.apk"}
+        "links":{"universal":"https://github.com/thunderbird/thunderbird-android/releases/download/THUNDERBIRD_27_0b2/thunderbird-27.0b2.apk"}
       }
     }
   },
    {
     "name": "Tor Browser",
     "source": [
-        "https://www.torproject.org/download/",
-        "https://tor.eff.org/download/"
-    ],
+      "https://www.torproject.org/download/",
+      "https://dist.torproject.org/torbrowser"
+      ],
     "logo": "images/Tor Browser.png",
     "description": "Tor Browser 是 Tor Project 开发的匿名浏览器，基于 Mozilla Firefox 修改，默认通过 Tor 网络访问互联网，用于隐藏 IP 和保护隐私，免费且开源。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": {"x64":"https://tor.eff.org/dist/torbrowser/15.0.7/tor-browser-windows-x86_64-portable-15.0.7.exe"}
+        "links": {"x64":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-windows-x86_64-portable-16.0.4.exe","x86":"tor-browser-windows-i686-portable-16.0.4.exe"}
       },
       "macos":{
-        "links":{"universal":"https://tor.eff.org/dist/torbrowser/15.0.7/tor-browser-macos-15.0.7.dmg"}
+        "links":{"universal":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-macos-16.0.4.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://tor.eff.org/dist/torbrowser/15.0.7/tor-browser-linux-x86_64-15.0.7.tar.xz"}
+        "links":{"x64":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-linux-x86_64-16.0.4.tar.xz","arm64":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-linux-aarch64-16.0.4.tar.xz"}
       },
       "android":{
-        "links":{"x86":"https://dist.torproject.org/torbrowser/15.0.7/tor-browser-android-x86-15.0.7.apk","x64":"https://dist.torproject.org/torbrowser/15.0.7/tor-browser-android-x86_64-15.0.7.apk","arm32":"https://dist.torproject.org/torbrowser/15.0.7/tor-browser-android-armv7-15.0.7.apk","arm64":"https://dist.torproject.org/torbrowser/15.0.7/tor-browser-android-aarch64-15.0.7.apk"}
+        "links":{"x64":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-qa-android-x86_64-16.0.4.apk","arm32":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-qa-android-armv7-16.0.4.apk","arm64":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-android-aarch64-16.0.4.apk"}
       }
     }
   },
@@ -754,13 +735,13 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "universal":"https://download.virtualbox.org/virtualbox/7.1.6/VirtualBox-7.1.6-167084-Win.exe"}
+        "links": { "universal":"https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe"}
       },
       "macos":{
-        "links":{"intel":"https://download.virtualbox.org/virtualbox/7.1.6/VirtualBox-7.1.6-167084-OSX.dmg","apple_silicon":"https://download.virtualbox.org/virtualbox/7.1.6/VirtualBox-7.1.6-167084-macOSArm64.dmg"}
+        "links":{"intel":"https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-OSX.dmg","apple_silicon":"https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-macOSArm64.dmg"}
       },
       "linux":{
-        "links":{"x64":"https://download.virtualbox.org/virtualbox/7.1.6/VirtualBox-7.1.6-167084-Linux_amd64.run"}
+        "links":{"x64":"https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Linux_amd64.run"}
       }
     }
   },
@@ -772,16 +753,16 @@
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
-        "links": { "x86":"https://download.videolan.org/pub/videolan/vlc/last/win32/vlc-3.0.23-win32.exe","x64":"https://download.videolan.org/pub/videolan/vlc/last/win64/vlc-3.0.23-win64.exe","arm64":"https://download.videolan.org/pub/videolan/vlc/last/winarm64/vlc-3.0.23-winarm64.exe"}
+        "links": { "x86":"https://download.videolan.org/pub/videolan/vlc/3.0.24/win32/vlc-3.0.24-win32.exe","x64":"https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.exe","arm64":"https://download.videolan.org/pub/videolan/vlc/3.0.24/winarm64/vlc-3.0.24-winarm64.exe"}
       },
       "macos":{
-        "links":{"intel":"https://download.videolan.org/pub/videolan/vlc/last/macosx/vlc-3.0.23-intel64.dmg","apple_silicon":"https://update.code.visualstudio.com/latest/darwin-arm64/stable"}
+        "links":{"universal":"https://download.videolan.org/pub/videolan/vlc/3.0.24/macosx/vlc-3.0.24-universal.dmg","intel":"https://download.videolan.org/pub/videolan/vlc/3.0.24/macosx/vlc-3.0.24-intel64.dmg","apple_silicon":"https://download.videolan.org/pub/videolan/vlc/3.0.24/macosx/vlc-3.0.24-arm64.dmg"}
       },
       "linux":{
-        "links":{"universal":"https://download.videolan.org/pub/videolan/vlc/last/vlc-3.0.23.tar.xz"}
+        "links":{"universal":"https://download.videolan.org/pub/videolan/vlc/3.0.24/vlc-3.0.24.tar.xz"}
       },
       "android":{
-        "links":{"x64":"https://get.videolan.org/vlc-android/3.7.0/VLC-Android-3.7.0-x86_64.apk", "x86":"https://get.videolan.org/vlc-android/3.7.0/VLC-Android-3.7.0-x86.apk", "arm64":"https://get.videolan.org/vlc-android/3.7.0/VLC-Android-3.7.0-arm64-v8a.apk", "arm32":"https://get.videolan.org/vlc-android/3.7.0/VLC-Android-3.7.0-armeabi-v7a.apk"}
+        "links":{"x64":"https://download.videolan.org/pub/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-x86_64.apk", "x86":"https://download.videolan.org/pub/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-x86.apk", "arm64":"https://download.videolan.org/pub/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-arm64-v8a.apk", "arm32":"https://download.videolan.org/pub/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-armeabi-v7a.apk"}
       },
       "ios":{
         "links":{"ios":"https://apps.apple.com/us/app/vlc-media-player/id650377962"}
