@@ -340,7 +340,7 @@
     "source": [
       "https://imhex.werwolv.net",
       "https://github.com/WerWolv/ImHex/releases/"
-    ]
+    ],
     "logo": "images/ImHex.png",
     "description": "ImHex 是一款免费开源的跨平台十六进制编辑器，可用于查看、编辑和分析二进制文件，具备数据解析、模式匹配、文件结构识别等功能，适合逆向工程和数据分析。",
     "platforms": {
