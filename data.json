@@ -111,27 +111,7 @@
       }
     }
   },
-  {
-    "name": "Chromium",
-    "source":"https://download-chromium.appspot.com",
-    "logo": "images/Chromium.png",
-    "description": "Chromium 是由谷歌（Google）主导开发的开源网页浏览器项目，也是商业浏览器 Google Chrome 的核心基础。它提供了浏览器的大部分核心代码、Blink 渲染引擎以及 V8 引擎。",
-    "platforms": {
-      "windows": {
-        "supported_versions": ["10", "11"],
-        "links": { "x64": "https://download-chromium.appspot.com/dl/Win_x64?type=snapshots", "x86":"https://download-chromium.appspot.com/dl/Win?type=snapshots"}
-      },
-      "macos": {
-        "links": { "intel": "https://download-chromium.appspot.com/dl/Mac?type=snapshots","apple_silicon":"https://download-chromium.appspot.com/dl/Mac_Arm?type=snapshots"}
-      },
-       "android": {
-        "links":{"universal":"https://download-chromium.appspot.com/dl/Android?type=snapshots","arm64":"https://download-chromium.appspot.com/dl/Android_Arm64?type=snapshots"}
-      },
-      "linux":{
-        "links":{"x64":"https://download-chromium.appspot.com/dl/Linux_x64?type=snapshots","x86":"https://download-chromium.appspot.com/dl/Linux?type=snapshots"}
-      }
-    }
-  },
+
    {
     "name": "Clipy",
     "source": "https://github.com/Clipy/Clipy/releases/",
@@ -742,6 +722,31 @@
       },
       "android":{
         "links":{"x64":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-qa-android-x86_64-16.0.4.apk","arm32":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-qa-android-armv7-16.0.4.apk","arm64":"https://dist.torproject.org/torbrowser/16.0.4/tor-browser-android-aarch64-16.0.4.apk"}
+      }
+    }
+  },
+    {
+    "name": "Ungoogled Chromium",
+    "source":[
+      "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases",
+      "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases",
+      "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases"
+    ]
+    "logo": "images/Chromium.png",
+    "description": "Ungoogled Chromium 是基于 Chromium 的开源浏览器，通过补丁彻底移除 Google 服务、追踪与自动更新，强化隐私控制；代价是需手动装扩展、配搜索且少部分依赖服务受限。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_x64.exe", "x86":"https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_x86.exe","arm64":"https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_arm64.exe"}
+      },
+      "macos": {
+        "links": { "intel": "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_x86_64-macos.dmg","apple_silicon":"https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_arm64-macos.dmg"}
+      },
+       "android": {
+        "links":{"universal":"https://download-chromium.appspot.com/dl/Android?type=snapshots","arm64":"https://download-chromium.appspot.com/dl/Android_Arm64?type=snapshots"}
+      },
+      "linux":{
+        "links":{"x64":"https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/159.0.8154.58-2/ungoogled-chromium-159.0.8154.58-1-arm64.AppImage","x86":"https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/159.0.8154.58-2/ungoogled-chromium-159.0.8154.58-1-x86_64.AppImage"}
       }
     }
   },
