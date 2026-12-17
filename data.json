@@ -731,7 +731,7 @@
       "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases",
       "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases",
       "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases"
-    ]
+    ],
     "logo": "images/Chromium.png",
     "description": "Ungoogled Chromium 是基于 Chromium 的开源浏览器，通过补丁彻底移除 Google 服务、追踪与自动更新，强化隐私控制；代价是需手动装扩展、配搜索且少部分依赖服务受限。",
     "platforms": {
