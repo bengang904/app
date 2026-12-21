@@ -165,30 +165,6 @@
       }
     }
   },
-   {
-    "name": "Firefox",
-    "source": "https://archive.mozilla.org/pub/",
-    "logo": "images/Firefox.png",
-    "description": "Firefox 是一款由 Mozilla 基金会开发的开源网页浏览器。它以速度、隐私保护以及用户自定义的高度可扩展性而闻名。",
-    "platforms": {
-      "windows": {
-        "supported_versions": ["10", "11"],
-        "links": { "x64":"https://archive.mozilla.org/pub/firefox/releases/162.0/win64/zh-CN/Firefox%20Setup%20162.0.exe","x86":"https://archive.mozilla.org/pub/firefox/releases/162.0/win32/zh-CN/Firefox%20Setup%20162.0.exe","arm64":"https://archive.mozilla.org/pub/firefox/releases/162.0/win64-aarch64/zh-CN/Firefox%20Setup%20162.0.exe"}
-      },
-      "macos":{
-        "links":{"universal":"https://archive.mozilla.org/pub/firefox/releases/162.0/mac/zh-CN/Firefox%20162.0.dmg"}
-      },
-      "linux":{
-        "links":{"x64":"https://archive.mozilla.org/pub/firefox/releases/162.0/linux-x86_64/zh-CN/firefox-162.0.tar.xz"}
-      },
-      "android":{
-        "links":{"universal":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android/fenix-162.0.multi.android-universal.apk","x64":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android-x86_64/fenix-162.0.multi.android-x86_64.apk","arm64":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android-arm64-v8a/fenix-162.0.multi.android-arm64-v8a.apk","arm32":"https://archive.mozilla.org/pub/fenix/releases/162.0/android/fenix-162.0-android-armeabi-v7a/fenix-162.0.multi.android-armeabi-v7a.apk"}
-      },
-      "ios":{
-        "links":{"ios":"https://apps.apple.com/us/app/firefox-private-web-browser/id989804926"}
-      }
-    }
-  },
   {
     "name": "FreeCAD",
     "source": [
@@ -424,7 +400,7 @@
         "https://www.libreoffice.org/download/"
     ],
     "logo": "images/LibreOffice.png",
-    "description": "LibreOffice是一款开源免费的办公套件，由文档基金会维护和开发。旨在为全球用户提供无广告、无隐私追踪、完全自由的专业办公体验，广泛应用于个人、企业以及公共行政机构。",
+    "description": "LibreOffice 是一款开源免费的办公套件，由文档基金会维护和开发。旨在为全球用户提供无广告、无隐私追踪、完全自由的专业办公体验，广泛应用于个人、企业以及公共行政机构。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
@@ -435,6 +411,27 @@
       },
       "linux":{
         "links":{"x64":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/rpm/x86_64/LibreOffice_26.8.3_Linux_x86-64_rpm.tar.gz","arm64":"https://download.documentfoundation.org/libreoffice/stable/26.8.3/rpm/aarch64/LibreOffice_26.8.3_Linux_aarch64_rpm.tar.gz"}
+      }
+    }
+  },
+   {
+    "name": "LibreWolf",
+    "source": [
+        "https://librewolf.net/installation/",
+        "https://librewolf.dev/librewolf/bsys6/releases"
+    ],
+    "logo": "images/LibreWolf.png",
+    "description": "LibreWolf 是基于 Firefox 的免费开源浏览器，注重隐私保护、安全性与反指纹追踪。它移除了部分遥测功能，默认强化跟踪拦截，减少数据收集，适合追求开源、隐私自主和浏览器控制权的极客用户。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64":"https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-windows-x86_64-setup.exe","arm64":"https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-windows-arm64-setup.exe"}
+      },
+      "macos":{
+        "links":{"intel":"https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-macos-x86_64-package.dmg","apple_silicon":"https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-macos-arm64-package.dmg"}
+      },
+      "linux":{
+        "links":{"x64":"https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-linux-x86_64-deb.deb","arm64":"https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-linux-arm64-deb.deb"}
       }
     }
   },
