@@ -730,7 +730,8 @@
     "source":[
       "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases",
       "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases",
-      "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases"
+      "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases",
+      "https://github.com/ungoogled-software/ungoogled-chromium-android/releases"
     ],
     "logo": "images/Chromium.png",
     "description": "Ungoogled Chromium 是基于 Chromium 的开源浏览器，通过补丁彻底移除 Google 服务、追踪与自动更新，强化隐私控制；代价是需手动装扩展、配搜索且少部分依赖服务受限。",
@@ -743,7 +744,7 @@
         "links": { "intel": "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_x86_64-macos.dmg","apple_silicon":"https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_arm64-macos.dmg"}
       },
        "android": {
-        "links":{"universal":"https://download-chromium.appspot.com/dl/Android?type=snapshots","arm64":"https://download-chromium.appspot.com/dl/Android_Arm64?type=snapshots"}
+        "links":{"arm32":"https://github.com/ungoogled-software/ungoogled-chromium-android/releases/download/158.0.8127.88-1/ChromePublic_arm.apk","arm64":"https://github.com/ungoogled-software/ungoogled-chromium-android/releases/download/158.0.8127.88-1/ChromePublic_arm64.apk"}
       },
       "linux":{
         "links":{"x64":"https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/159.0.8154.58-2/ungoogled-chromium-159.0.8154.58-1-arm64.AppImage","x86":"https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/159.0.8154.58-2/ungoogled-chromium-159.0.8154.58-1-x86_64.AppImage"}
