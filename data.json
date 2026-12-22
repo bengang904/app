@@ -731,7 +731,7 @@
       "https://github.com/ungoogled-software/ungoogled-chromium-android/releases"
     ],
     "logo": "images/Chromium.png",
-    "description": "Ungoogled Chromium 是基于 Chromium 的开源浏览器，通过补丁彻底移除 Google 服务、追踪与自动更新，强化隐私控制；代价是需手动装扩展、配搜索且少部分依赖服务受限。",
+    "description": "Ungoogled Chromium 是基于 Chromium 的开源浏览器，通过补丁彻底移除 Google 服务、追踪与自动更新，强化隐私控制；代价是需手动装扩展、配搜索且少部分依赖服务受限，是 Chrome 的代替品",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
@@ -794,7 +794,7 @@
     "name": "VSCodium",
     "source":"https://github.com/VSCodium/vscodium/releases",
     "logo": "images/VSCodium.png",
-    "description": "VSCodium 是基于微软 VS Code 开源代码构建的免费、开源代码编辑器，移除了微软品牌、专有遥测及部分专有服务。支持 Python、C++、HTML、JavaScript、插件扩展、Git 和终端，可作为 VS Code 的替代品。",
+    "description": "VSCodium 是基于微软 Visual Studio Code (VS Code) 开源代码构建的免费、开源代码编辑器，移除了微软品牌、专有遥测及部分专有服务。支持 Python、C++、HTML、JavaScript、插件扩展、Git 和终端，可作为 VS Code 的替代品。",
     "platforms": {
       "windows": {
         "supported_versions": ["10", "11"],
@@ -820,6 +820,27 @@
       "windows": {
         "supported_versions": ["10", "11"],
         "links": { "universal":"https://github.com/IgorMundstein/WinMemoryCleaner/releases/download/3.0.8/WinMemoryCleaner.exe"}
+      }
+    }
+  },
+   {
+    "name": "Zen Browser",
+    "source":[
+        "https://zen-browser.app/download",
+        "https://github.com/zen-browser/desktop/releases"
+    ],
+    "logo": "images/Zen Browser.png",
+    "description": "Zen Browser 是基于 Firefox 的开源浏览器，主打简洁美观与高效工作流。独特优势是垂直标签栏、紧凑侧边栏、分屏浏览、工作区管理及高度自定义界面，兼容 Firefox 扩展，兼顾多任务效率与个性化体验。",
+    "platforms": {
+      "windows": {
+        "supported_versions": ["10", "11"],
+        "links": { "x64":"https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe","arm64":"https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer-arm64.exe"}
+      },
+      "macos":{
+        "links":{"universal":"https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.macos-universal.dmg"}
+      },
+      "linux":{
+        "links":{"x64":"https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-x86_64.tar.xz", "arm64":"https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-aarch64.tar.xz"}
       }
     }
   }
